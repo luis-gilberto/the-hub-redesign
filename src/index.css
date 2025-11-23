@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.perspective-container {
+  perspective: 2000px;
+  perspective-origin: center center;
+}
+
+@layer base {
+  :root {
+    --color-background: hsl(0, 0%, 98%);
+    --color-foreground: hsl(0, 0%, 10%);
+    --color-card: hsl(0, 0%, 90%);
+    --color-card-foreground: hsl(0, 0%, 0%);
+    --color-popover: hsl(0, 0%, 90%);
+    --color-popover-foreground: hsl(0, 0%, 0%);
+    --color-primary: hsl(19, 100%, 50%);
+    --color-primary-foreground: hsl(0, 0%, 100%);
+    --color-secondary: hsl(19, 100%, 50%);
+    --color-secondary-foreground: hsl(0, 0%, 100%);
+    --color-muted: hsl(0, 0%, 80%);
+    --color-muted-foreground: hsl(0, 0%, 20%);
+    --color-accent: hsl(0, 0%, 80%);
+    --color-accent-foreground: hsl(0, 0%, 0%);
+    --color-destructive: hsl(0, 100%, 40%);
+    --color-destructive-foreground: hsl(0, 0%, 100%);
+    --color-border: hsl(0, 0%, 80%);
+    --color-input: hsl(0, 0%, 80%);
+    --color-ring: hsl(19, 100%, 50%);
+    --color-text-primary: hsl(0, 0%, 0%);
+    --color-text-secondary: hsl(0, 0%, 20%);
+    --font-sans: "Universal Sans Display", sans-serif;
+    --font-serif: "Times New Roman", serif;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  body {
+    @apply text-text-primary;
+  }
+
+  .dark {
+    --color-background: hsl(0, 0%, 5%);
+    --color-foreground: hsl(0, 0%, 98%);
+    --color-card: hsl(0, 0%, 10%);
+    --color-card-foreground: hsl(0, 0%, 98%);
+    --color-popover: hsl(0, 0%, 10%);
+    --color-popover-foreground: hsl(0, 0%, 98%);
+    --color-muted: hsl(0, 0%, 20%);
+    --color-muted-foreground: hsl(0, 0%, 70%);
+    --color-accent: hsl(0, 0%, 20%);
+    --color-accent-foreground: hsl(0, 0%, 98%);
+    --color-border: hsl(0, 0%, 20%);
+    --color-input: hsl(0, 0%, 20%);
+    --color-text-primary: hsl(0, 0%, 98%);
+    --color-text-secondary: hsl(0, 0%, 70%);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
